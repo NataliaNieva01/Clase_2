@@ -13,6 +13,6 @@ public class Ejercicio_2 {
 /*
 ```
 
-        * **Explicación:** Se incluye la secuencia de escape **\\n** dentro
+        Explicación: Se incluye la secuencia de escape **\\n** dentro
         de la cadena de texto, lo cual genera un salto de línea automático en medio del mensaje[5].
  */
